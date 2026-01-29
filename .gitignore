@@ -1,0 +1,10 @@
+.venv/
+.idea/
+__pycache__/
+build/
+dist/
+*.exe
+bot_status.json
+my_moneybook.xlsx
+debug_gemini.py
+list_models.py
