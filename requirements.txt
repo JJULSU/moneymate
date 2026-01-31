@@ -1,0 +1,6 @@
+pyTelegramBotAPI
+google-generativeai
+pillow
+openpyxl
+pystray
+python-dotenv

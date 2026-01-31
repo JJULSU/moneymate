@@ -8,3 +8,4 @@ bot_status.json
 my_moneybook.xlsx
 debug_gemini.py
 list_models.py
+.env
